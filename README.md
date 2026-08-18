@@ -14,7 +14,7 @@ show_toc: true
 
 ````stepper
 # Valider la ressource suivante
-[Voir la ressource "HTML - Chapitre 1 | Introduction au HTML"](https://simplonco.github.io/dev-web-html-chapitre-1-introduction-au-html/)
+[Voir la ressource "HTML - Chapitre 2 \| What's in your <head> ?"](https://simplonco.github.io/dev-web-html-chapitre-2-whats-in-your-head/)
 # Être à l'aise avec la syntaxe des balises HTML
 ![Illustration d'un élément HTML. Un élément HTML se compose d'un contenu situé entre deux balises](images/element-html.png)
 ````
@@ -205,4 +205,6 @@ Mets en forme le travail que tu as réalisé durant cette ressource et compare l
 - [ ] Un bloc abréviation est présent
 - [ ] Un bloc de code est présent et le code est lisible
 
-[Voir la solution](solution)
+---
+
+[Voir la solution](solution){:.alert-info}
